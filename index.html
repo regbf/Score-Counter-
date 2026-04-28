@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scoreboard · Contador de Pontos</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- TIME DA CASA -->
+        <div class="team">
+            <h3>HOME</h3>
+            <div class="score" id="home-score">0</div>
+            <div class="buttons">
+                <button class="point-btn" data-team="home" data-points="1">+1</button>
+                <button class="point-btn" data-team="home" data-points="2">+2</button>
+                <button class="point-btn" data-team="home" data-points="3">+3</button>
+            </div>
+        </div>
+
+        <!-- TIME VISITANTE -->
+        <div class="team">
+            <h3>GUEST</h3>
+            <div class="score" id="guest-score">0</div>
+            <div class="buttons">
+                <button class="point-btn" data-team="guest" data-points="1">+1</button>
+                <button class="point-btn" data-team="guest" data-points="2">+2</button>
+                <button class="point-btn" data-team="guest" data-points="3">+3</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Botão RESET (zera os dois placares) -->
+    <div class="reset-container">
+        <button id="reset-btn">🔄 RESET NUMERAÇÃO</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
